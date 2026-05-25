@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-container">
+        <!-- Landing Screen -->
+        <section id="landing-screen" class="screen active">
+            <header>
+                <h1>Frontend Quiz</h1>
+                <p>Test your knowledge with 5 questions</p>
+            </header>
+            <button id="start-btn" class="btn btn-primary">Start Quiz</button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span id="question-counter">Question 1 of 5</span>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="timer">
+                    <span id="timer-display">15</span>s
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text">Question text goes here</h2>
+                <div id="options-container" class="options-container">
+                    <!-- Options will be dynamically inserted -->
+                </div>
+            </div>
+
+            <div id="feedback" class="feedback hidden">
+                <p id="feedback-text"></p>
+            </div>
+        </section>
+
+        <!-- Results Screen -->
+        <section id="results-screen" class="screen">
+            <header>
+                <h1>Quiz Complete!</h1>
+                <div class="score-display">
+                    <span id="final-score">0</span> / 5
+                </div>
+                <p id="score-message">Great job!</p>
+            </header>
+            <button id="restart-btn" class="btn btn-primary">Try Again</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:991px){
+
+  .about-container,
+  .contact-container{
+    grid-template-columns:1fr;
+  }
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .nav-links{
+    position:absolute;
+    top:80px;
+    right:-100%;
+    flex-direction:column;
+    background:#111;
+    width:250px;
+    height:100vh;
+    padding:40px;
+    transition:0.5s;
+  }
+
+  .nav-links.active{
+    right:0;
+  }
+
+  .hamburger{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+  }
+
+  .hamburger span{
+    width:25px;
+    height:3px;
+    background:#fff;
+  }
+
+  .stats{
+    flex-direction:column;
+  }
+
+}

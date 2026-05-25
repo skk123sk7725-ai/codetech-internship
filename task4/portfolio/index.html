@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Developer Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <!-- ================= LOADER ================= -->
+  <div id="loader">
+    <div class="loader-circle"></div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="progress-bar"></div>
+
+  <!-- Animated Cursor -->
+  <div class="cursor"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">DEV<span>skk</span></div>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+
+    <div class="particles"></div>
+
+    <div class="hero-content">
+
+      <h3>Hello, I'm</h3>
+
+      <h1>SHRIKANT KUSHWAHA</h1>
+
+      <h2>
+        I'm a
+        <span class="typing"></span>
+      </h2>
+
+      <p>
+        Python Developer, Web Scraping Engineer & Modern Web Developer
+        building futuristic digital experiences.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <a href="#contact" class="btn secondary-btn">Hire Me</a>
+      </div>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+
+    <div class="section-title">
+      <h2>About Me</h2>
+    </div>
+
+    <div class="about-container">
+
+      <div class="about-image">
+        <img src="images/ME.JPG" style="height: 200px; width:200px; border: 50%;"  alt="profile">
+      </div>
+
+      <div class="about-content">
+
+        <h3>Professional Developer</h3>
+
+        <p>
+          I specialize in Python development, automation systems,
+          web scraping, backend architecture, and modern responsive websites.
+        </p>
+
+        <div class="stats">
+
+          <div class="stat-card">
+            <h2>50+</h2>
+            <p>Projects</p>
+          </div>
+
+          <div class="stat-card">
+            <h2>2+</h2>
+            <p>Years Experience</p>
+          </div>
+
+          <div class="stat-card">
+            <h2>15+</h2>
+            <p>Clients</p>
+          </div>
+
+        </div>
+
+        <div class="education">
+          <h4>Education</h4>
+          <p>B.Tech Computer Science Engineering</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+
+    <div class="section-title">
+      <h2>Skills</h2>
+    </div>
+
+    <div class="skills-container">
+
+      <div class="skill">
+        <h4>Frontend Development</h4>
+        <div class="progress">
+          <span style="width: 90%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h4>Python Development</h4>
+        <div class="progress">
+          <span style="width: 95%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h4>Web Scraping</h4>
+        <div class="progress">
+          <span style="width: 92%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h4>Automation</h4>
+        <div class="progress">
+          <span style="width: 88%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h4>Backend Development</h4>
+        <div class="progress">
+          <span style="width: 85%"></span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+
+    <div class="section-title">
+      <h2>Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project Card -->
+      <div class="project-card">
+        <img src="images/p1.jpeg" alt="">
+        <div class="project-content">
+          <h3>Web Scraper</h3>
+          <p>Advanced Python data extraction system.</p>
+
+          <div class="tech-stack">
+            Python • Selenium • BeautifulSoup
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/p2.jpeg" alt="">
+        <div class="project-content">
+          <h3>Automation Bot</h3>
+          <p>Powerful workflow automation software.</p>
+
+          <div class="tech-stack">
+            Python • APIs • Automation
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/p3.jpeg" alt="">
+        <div class="project-content">
+          <h3>Portfolio Website</h3>
+          <p>Modern responsive developer portfolio.</p>
+
+          <div class="tech-stack">
+            HTML • CSS • JavaScript
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/p4.jpeg" alt="">
+        <div class="project-content">
+          <h3>AI Tool</h3>
+          <p>AI powered productivity application.</p>
+
+          <div class="tech-stack">
+            Python • AI • APIs
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/p5.jpeg" alt="">
+        <div class="project-content">
+          <h3>Analytics Dashboard</h3>
+          <p>Interactive admin dashboard with charts.</p>
+
+          <div class="tech-stack">
+            JS • Charts • API
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/p6.jpeg" alt="">
+        <div class="project-content">
+          <h3>REST API Project</h3>
+          <p>Backend API service with authentication.</p>
+
+          <div class="tech-stack">
+            Flask • FastAPI • JWT
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services" class="section">
+
+    <div class="section-title">
+      <h2>Services</h2>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <i class="fas fa-code"></i>
+        <h3>Web Development</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-robot"></i>
+        <h3>Automation</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-spider"></i>
+        <h3>Web Scraping</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-server"></i>
+        <h3>API Development</h3>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-brain"></i>
+        <h3>AI Integration</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= RESUME ================= -->
+  <section id="resume" class="section">
+
+    <div class="section-title">
+      <h2>Resume</h2>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>Python Developer</h3>
+        <p>2024 - Present</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Frontend Developer</h3>
+        <p>2023 - 2024</p>
+      </div>
+
+    </div>
+
+    <div class="resume-download">
+      <a href="#" class="btn primary-btn">
+        Download CV
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+
+    <div class="section-title">
+      <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-container">
+
+      <form id="contact-form">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button type="submit" class="btn primary-btn">
+          Send Message
+        </button>
+
+      </form>
+
+      <div class="contact-info">
+        <p>Email: john@example.com</p>
+        <p>Phone: +91 9876543210</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+
+    <div class="footer-content">
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <p>© 2026 Developer Portfolio. All Rights Reserved.</p>
+
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <button id="scrollTopBtn">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
